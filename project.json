@@ -1,7 +1,7 @@
 {
   "ProjectName": "Gerber.AzureDevOps",
   "Description": "Azure DevOps tools for Gerber, including repositories, branches, pipelines, and work items.",
-  "Version": "0.4.0",
+  "Version": "0.4.1-preview",
   "Preamble": [
     "Set-StrictMode -Version Latest",
     "$ErrorActionPreference = 'Stop'"
@@ -16,6 +16,7 @@
         "Plugin": true,
         "Namespace": "ado",
         "ApiVersion": "1",
+        "Conformance": ["RootNavigation"],
         "MinimumGerberVersion": "0.2.1-preview02",
         "Repository": {
           "Uri": "https://www.powershellgallery.com/api/v2",
