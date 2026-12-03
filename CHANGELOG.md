@@ -7,11 +7,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Added
 
-- Manifest declares `PrivateData.Gerber.Conformance = RootNavigation`, required by Gerber Core to load the plugin.
-- `ado.settings.showMicrosoftHostedPools` in `Gerber.AzureDevOps.json`: Microsoft-hosted
-  pools (`isHosted: true`) are shown in `/ado agents list` by default; set the
-  boolean to `false` to omit them. `/ado config` toggles it interactively and registers as the eleventh command.
-
 ### Changed
 
 ### Deprecated
@@ -20,9 +15,20 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Fixed
 
-- Pressing Esc twice quickly in a plugin menu (for example `/ado config`) now returns to the Gerber root menu from every `/ado` submenu instead of showing a "Return to the Gerber root menu" error or only going back one level.
-
 ### Security
+
+## [0.5.0] - 2026-12-03
+
+### Added
+
+- Manifest declares `PrivateData.Gerber.Conformance = RootNavigation`, required by Gerber Core to load the plugin.
+- `ado.settings.showMicrosoftHostedPools` in `Gerber.AzureDevOps.json`: Microsoft-hosted
+  pools (`isHosted: true`) are shown in `/ado agents list` by default; set the
+  boolean to `false` to omit them. `/ado config` toggles it interactively and registers as the eleventh command.
+
+### Fixed
+
+- Pressing Esc twice quickly in a plugin menu (for example `/ado config`) now returns to the Gerber root menu from every `/ado` submenu instead of showing a "Return to the Gerber root menu" error or only going back one level.
 
 ## [0.4.0] - 2026-11-22
 
@@ -103,7 +109,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 - Hello scaffolding and dependency on the removed Core Ado API.
 
-[Unreleased]: https://github.com/stiwicourage/Gerber.AzureDevOps/compare/0.4.0...HEAD
+[Unreleased]: https://github.com/stiwicourage/Gerber.AzureDevOps/compare/0.5.0...HEAD
+[0.5.0]: https://github.com/stiwicourage/Gerber.AzureDevOps/compare/0.4.0...0.5.0
 [0.4.0]: https://github.com/stiwicourage/Gerber.AzureDevOps/compare/0.3.0...0.4.0
 [0.3.0]: https://github.com/stiwicourage/Gerber.AzureDevOps/compare/0.2.3...0.3.0
 [0.2.3]: https://github.com/stiwicourage/Gerber.AzureDevOps/compare/0.2.2...0.2.3

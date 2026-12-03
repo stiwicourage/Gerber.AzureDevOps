@@ -4,10 +4,6 @@
 
 ### Added
 
-- `/ado config` toggles whether Microsoft-hosted pools are listed by
-  `/ado agents list`. They are shown by default; the choice is stored as
-  `ado.settings.showMicrosoftHostedPools` in `Gerber.AzureDevOps.json`.
-
 ### Changed
 
 ### Deprecated
@@ -16,9 +12,19 @@
 
 ### Fixed
 
-- Pressing Esc twice quickly in a plugin menu now returns to the Gerber root menu from every `/ado` submenu without an error.
-
 ### Security
+
+## [0.5.0] - 2026-12-03
+
+### Added
+
+- `/ado config` toggles whether Microsoft-hosted pools are listed by
+  `/ado agents list`. They are shown by default; the choice is stored as
+  `ado.settings.showMicrosoftHostedPools` in `Gerber.AzureDevOps.json`.
+
+### Fixed
+
+- Pressing Esc twice quickly in a plugin menu now returns to the Gerber root menu from every `/ado` submenu without an error.
 
 ## [0.4.0] - 2026-11-22
 
@@ -85,7 +91,8 @@
 
 - Initial release of the Azure DevOps plugin for Gerber. See `CHANGELOG.md` for details.
 
-[Unreleased]: https://github.com/stiwicourage/Gerber.AzureDevOps/compare/0.4.0...HEAD
+[Unreleased]: https://github.com/stiwicourage/Gerber.AzureDevOps/compare/0.5.0...HEAD
+[0.5.0]: https://github.com/stiwicourage/Gerber.AzureDevOps/compare/0.4.0...0.5.0
 [0.4.0]: https://github.com/stiwicourage/Gerber.AzureDevOps/compare/0.3.0...0.4.0
 [0.3.0]: https://github.com/stiwicourage/Gerber.AzureDevOps/compare/0.2.3...0.3.0
 [0.2.3]: https://github.com/stiwicourage/Gerber.AzureDevOps/compare/0.2.2...0.2.3
